@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# Secrets — never commit API keys
+.env
+
+# FAISS index is auto-built on first run — no need to track it in git
+data/faiss/
+
+# Generated outputs — reviewer will regenerate these
+output/
+logs/
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
